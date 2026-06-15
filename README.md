@@ -17,11 +17,11 @@ Press a hotkey from anywhere on your desktop. Type what you want. Get a working 
 ![Linux](https://img.shields.io/badge/Linux-555555?style=for-the-badge&logo=linux&logoColor=white)
 [![Website](https://img.shields.io/badge/Website-cmd--k.site-555555?style=for-the-badge&logo=safari&logoColor=white)](https://www.cmd-k.site)
 
-[![Downloads](https://img.shields.io/github/downloads/LakshmanTurlapati/Cmd-K/total?style=for-the-badge&logo=github&logoColor=white&color=555555)](https://github.com/LakshmanTurlapati/Cmd-K/releases)
-[![Stars](https://img.shields.io/github/stars/LakshmanTurlapati/Cmd-K?style=for-the-badge&logo=github&logoColor=white&color=555555)](https://github.com/LakshmanTurlapati/Cmd-K/stargazers)
-[![Forks](https://img.shields.io/github/forks/LakshmanTurlapati/Cmd-K?style=for-the-badge&logo=github&logoColor=white&color=555555)](https://github.com/LakshmanTurlapati/Cmd-K/network/members)
-[![Issues](https://img.shields.io/github/issues/LakshmanTurlapati/Cmd-K?style=for-the-badge&logo=github&logoColor=white&color=555555)](https://github.com/LakshmanTurlapati/Cmd-K/issues)
-[![Last Commit](https://img.shields.io/github/last-commit/LakshmanTurlapati/Cmd-K?style=for-the-badge&logo=github&logoColor=white&color=555555)](https://github.com/LakshmanTurlapati/Cmd-K/commits/main)
+[![Downloads](https://img.shields.io/github/downloads/fullselfbrowsing/cmd-k/total?style=for-the-badge&logo=github&logoColor=white&color=555555)](https://github.com/fullselfbrowsing/cmd-k/releases)
+[![Stars](https://img.shields.io/github/stars/fullselfbrowsing/cmd-k?style=for-the-badge&logo=github&logoColor=white&color=555555)](https://github.com/fullselfbrowsing/cmd-k/stargazers)
+[![Forks](https://img.shields.io/github/forks/fullselfbrowsing/cmd-k?style=for-the-badge&logo=github&logoColor=white&color=555555)](https://github.com/fullselfbrowsing/cmd-k/network/members)
+[![Issues](https://img.shields.io/github/issues/fullselfbrowsing/cmd-k?style=for-the-badge&logo=github&logoColor=white&color=555555)](https://github.com/fullselfbrowsing/cmd-k/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/fullselfbrowsing/cmd-k?style=for-the-badge&logo=github&logoColor=white&color=555555)](https://github.com/fullselfbrowsing/cmd-k/commits/main)
 
 </div>
 
@@ -196,7 +196,7 @@ graph TB
 
 ## Download
 
-Grab the latest release from the [Releases page](https://github.com/LakshmanTurlapati/Cmd-K/releases).
+Grab the latest release from the [Releases page](https://github.com/fullselfbrowsing/cmd-k/releases).
 
 | Platform | Format | Notes |
 |---|---|---|
@@ -223,7 +223,7 @@ All builds are compiled and signed automatically via GitHub Actions -- nothing t
 
 ```bash
 # Clone the repository
-git clone https://github.com/LakshmanTurlapati/Cmd-K.git
+git clone https://github.com/fullselfbrowsing/cmd-k.git
 cd Cmd-K
 
 # Install frontend dependencies

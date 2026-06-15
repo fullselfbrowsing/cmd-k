@@ -240,7 +240,7 @@ async function handleSubmit() {
   }
 
   if (text === '/about') {
-    await window.electronAPI.openExternal('https://github.com/LakshmanTurlapati/Cmd-K');
+    await window.electronAPI.openExternal('https://github.com/fullselfbrowsing/cmd-k');
     window.electronAPI.closeWindow();
     return;
   }

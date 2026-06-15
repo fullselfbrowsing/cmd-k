@@ -295,7 +295,7 @@ jobs:
       - name: Assemble latest.json
         run: |
           VERSION="${{ env.VERSION }}"
-          REPO_URL="https://github.com/LakshmanTurlapati/Cmd-K/releases/download/v${VERSION}"
+          REPO_URL="https://github.com/fullselfbrowsing/cmd-k/releases/download/v${VERSION}"
 
           # Read signatures
           SIG_MACOS=""

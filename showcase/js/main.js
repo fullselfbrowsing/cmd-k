@@ -9,7 +9,7 @@
 
   // ---- Version & download URLs ----
   var VERSION = '0.3.13'; // fallback if GitHub API unavailable
-  var DOWNLOAD_BASE = 'https://github.com/LakshmanTurlapati/Cmd-K/releases/download';
+  var DOWNLOAD_BASE = 'https://github.com/fullselfbrowsing/cmd-k/releases/download';
 
   function buildURLs(v) {
     return {
@@ -207,7 +207,7 @@
     applyDownloadURLs(URLS, VERSION);
 
     // Fetch latest release version from GitHub API and update
-    fetch('https://api.github.com/repos/LakshmanTurlapati/Cmd-K/releases/latest')
+    fetch('https://api.github.com/repos/fullselfbrowsing/cmd-k/releases/latest')
       .then(function(res) { return res.json(); })
       .then(function(data) {
         if (data && data.tag_name) {
